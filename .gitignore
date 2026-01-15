@@ -1,0 +1,13 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# ASP.NET
+appsettings.Development.json
+
+# OS
+.DS_Store
+Thumbs.db

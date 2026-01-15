@@ -1,0 +1,6 @@
+@Transaction_mini_project_HostAddress = http://localhost:5277
+
+GET {{Transaction_mini_project_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
